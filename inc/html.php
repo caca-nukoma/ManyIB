@@ -459,7 +459,14 @@ function buildPost($post, $res, $compact=false) {
 	$threadid = ($post['parent'] == TINYIB_NEWTHREAD) ? $post['id'] : $post['parent'];
 	$post_ids = $post["ip"] . $threadid . TINYIB_TRIPSEED;
 	$hashed_id = sha1($post_ids);
-	
+	$final_id = substr($hashed_id, 0, 8);
+
+	if (TINYIB_POSTERIDS) {
+		$final_id = $final_id;
+	} else {
+		$final_id = '';
+	}
+
 	if (TINYIB_REPORT) {
 		$reflink = '<a href="imgboard.php?report=' . $post['id'] . '" title="' . __('Report') . '">R</a> ';
 	} else {
@@ -583,6 +590,9 @@ EOF;
 	$return .= <<<EOF
 {$post["nameblock"]}
 </label>
+<span class="posterids">
+	$final_id;
+</span>
 <span class="reflink">
 	$reflink
 </span>
