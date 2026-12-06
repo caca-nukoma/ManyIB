@@ -229,7 +229,7 @@ function countPosts() {
 
 function totalFileSize() {
 	global $db;
-	return $db->querySingle("SELECT SUM(file_size) FROM " . TINYIB_DBPOSTS);
+	return $db->querySingle("SELECT COALESCE(SUM(file_size), 0) FROM " . TINYIB_DBPOSTS);
 }
 
 function allThreads($moderated_only = true) {
