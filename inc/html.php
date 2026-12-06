@@ -455,11 +455,11 @@ function backlinks($post) {
 }
 
 function buildPost($post, $res, $compact=false) {
-	$post_ids = $post[ip] . $threadid . $TINYIB_TRIPSEED;
-	$hashed_id = sha1($post_ids);
 	$return = "";
 	$threadid = ($post['parent'] == TINYIB_NEWTHREAD) ? $post['id'] : $post['parent'];
-
+	$post_ids = $post["ip"] . $threadid . TINYIB_TRIPSEED;
+	$hashed_id = sha1($post_ids);
+	
 	if (TINYIB_REPORT) {
 		$reflink = '<a href="imgboard.php?report=' . $post['id'] . '" title="' . __('Report') . '">R</a> ';
 	} else {
