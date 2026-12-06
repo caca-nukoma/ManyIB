@@ -70,7 +70,7 @@ function pageFooter() {
 
 	$total_threads = countThreads();
 	$total_posts = countPosts();
-	$total_filesize = totalFileSize();
+	$total_filesize = convertBytes(totalFileSize());
 
 
 	return <<<EOF
