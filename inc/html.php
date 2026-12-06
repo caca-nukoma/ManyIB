@@ -455,6 +455,8 @@ function backlinks($post) {
 }
 
 function buildPost($post, $res, $compact=false) {
+	$post_ids = $post[ip] . $threadid . $TINYIB_TRIPSEED;
+	$hashed_id = sha1($post_ids);
 	$return = "";
 	$threadid = ($post['parent'] == TINYIB_NEWTHREAD) ? $post['id'] : $post['parent'];
 
