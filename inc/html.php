@@ -591,7 +591,7 @@ EOF;
 {$post["nameblock"]}
 </label>
 <span class="posterids">
-	$final_id;
+	ID: $final_id
 </span>
 <span class="reflink">
 	$reflink
