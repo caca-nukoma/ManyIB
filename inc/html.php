@@ -68,9 +68,16 @@ function pageFooter() {
 	// If the footer link is removed from the page, please link to TinyIB somewhere on the site.
 	// This is all I ask in return for the free software you are using.
 
+	$total_threads = countThreads();
+	$total_posts = countPosts();
+	$total_filesize = totalFileSize();
+
+
 	return <<<EOF
 		<div class="footer">
-			- <a href="http://www.2chan.net" target="_blank">futaba</a> + <a href="http://www.1chan.net" target="_blank">futallaby</a> + <a href="https://codeberg.org/tslocum/tinyib" target="_blank">tinyib</a> -
+			- <a href="http://www.2chan.net" target="_blank">futaba</a> + <a href="http://www.1chan.net" target="_blank">futallaby</a> + <a href="https://codeberg.org/tslocum/tinyib" target="_blank">tinyib</a> + <a href="https://github.com/caca-nukoma/ManyIB" target="_blank">manyib</a> -
+			<br />
+			Serving {$total_posts} posts, {$total_threads} threads, and {$total_filesize} of files.	
 		</div>
 	</body>
 </html>

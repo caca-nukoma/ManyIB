@@ -222,6 +222,16 @@ function countThreads() {
 	return $db->querySingle("SELECT COUNT(*) FROM " . TINYIB_DBPOSTS . " WHERE parent = 0");
 }
 
+function countPosts() {
+	global $db;
+	return $db->querySingle("SELECT COUNT(*) FROM " . TINYIB_DBPOSTS);
+}
+
+function totalFileSize() {
+	global $db;
+	return $db->querySingle("SELECT SUM(file_size) FROM " . TINYIB_DBPOSTS);
+}
+
 function allThreads($moderated_only = true) {
 	global $db;
 	$threads = array();
