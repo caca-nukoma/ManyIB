@@ -460,9 +460,10 @@ function buildPost($post, $res, $compact=false) {
 	$post_ids = $post["ip"] . $threadid . TINYIB_TRIPSEED;
 	$hashed_id = sha1($post_ids);
 	$final_id = substr($hashed_id, 0, 8);
+	$id_colours = substr($hashed_id, 8, 6);
 
 	if (TINYIB_POSTERIDS) {
-		$final_id = $final_id;
+		$final_id = 'ID: ' . $final_id;
 	} else {
 		$final_id = '';
 	}
@@ -590,8 +591,8 @@ EOF;
 	$return .= <<<EOF
 {$post["nameblock"]}
 </label>
-<span class="posterids">
-	ID: $final_id
+<span class="posterids" style="colour: $id_colours;">
+	$final_id
 </span>
 <span class="reflink">
 	$reflink
