@@ -32,7 +32,7 @@ define('TINYIB_REPORTCAPTCHA', '');   // Reduce invalid reports by requiring use
 define('TINYIB_MANAGECAPTCHA', '');   // Improve security by requiring users to pass a CAPTCHA when logging in to the management panel: simple / hcaptcha / recaptcha  ['' to disable]
 define('TINYIB_REPORT', true);       // Allow users to report posts
 define('TINYIB_AUTOHIDE', 0);         // Amount of reports which will cause a post to be hidden until it is approved  [0 to disable]
-define('TINYIB_REQMOD', '');          // Require moderation before displaying posts: files / all  ['' to disable]
+define('TINYIB_REQMOD', 'files');          // Require moderation before displaying posts: files / all  ['' to disable]
 define('TINYIB_BANMESSAGE', true);    // Allow staff to append a custom message to posts when banning users
 define('TINYIB_UPDATEBUMPED', true);  // Update thread position when a reply is deleted
 define('TINYIB_SPOILERTEXT', true);  // Allow users to hide text until it is hovered over using the tags <s>text here</s> or <spoiler>text here</spoiler>
@@ -58,7 +58,7 @@ define('TINYIB_DEFAULTSTYLE', 'futaba'); // Default page style
 $tinyib_hidefieldsop = array();       // Fields to hide when creating a new thread - e.g. array('name', 'email', 'subject', 'message', 'file', 'embed', 'password')
 $tinyib_hidefields = array();         // Fields to hide when replying
 $tinyib_anonymous = array('Anonymous'); // Default name (or names)
-$tinyib_capcodes = array(array('Admin', 'red'), array('Mod', 'purple')); // Administrator and moderator capcode label and color
+$tinyib_capcodes = array(array('Admin', 'red'), array('Mod', 'purple'), array('Janitor', 'yellow')); // Administrator and moderator capcode label and color
 // Stylesheets (located in css)
 //   Format: File name excluding extension => Title
 $tinyib_stylesheets = array(
