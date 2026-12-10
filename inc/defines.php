@@ -13,6 +13,7 @@ define('TINYIB_WORDBREAK_IDENTIFIER', '@!@TINYIB_WORDBREAK@!@');
 define('TINYIB_SUPER_ADMINISTRATOR', 1);
 define('TINYIB_ADMINISTRATOR', 2);
 define('TINYIB_MODERATOR', 3);
+define('MANYIB_JANITOR', 4);
 define('TINYIB_DISABLED', 99);
 
 // The following are provided for backward compatibility and should not be relied upon

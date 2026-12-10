@@ -49,7 +49,7 @@ class SimpleCaptcha {
 	 * Used for dictionary words indicating the word-length
 	 * for font-size modification purposes
 	 */
-	public $maxWordLength = 6;
+	public $maxWordLength = 8;
 
 	/** Sessionname to store the original text */
 	public $session_var = 'tinyibcaptcha';
