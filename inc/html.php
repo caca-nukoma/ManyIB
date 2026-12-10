@@ -591,7 +591,7 @@ EOF;
 	$return .= <<<EOF
 {$post["nameblock"]}
 </label>
-<span class="posterids" style="color: $id_colours;">
+<span class="posterids" style="color: $id_colours; text-shadow: 0 1px 1px rgba(0, 0, 0, 0.65);">
 	$final_id
 </span>
 <span class="reflink">

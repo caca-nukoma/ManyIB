@@ -1,3 +1,25 @@
+# ManyIB - Lightweight and efficient multiboard imageboard
+
+ManyIB is a fork of TinyIB that aims to make the board less painful to set up and run as well as add more features, primarily multiple boards (hence the name). As of now, ManyIB includes: 
+**Stats footer:** ManyIB shows total posts, threads and size of files below the footer.  
+
+**User features:** ManyIB includes poster IDs, with colours derived from the hashed ID and thread number.  
+
+**Staff ranks:** ManyIB has a **janitor** rank, which ranks below moderators in power.  
+
+**Text and image formatting** ManyIB has the option to spoiler images and text on by default.  
+
+## Future features
+ManyIB plans to add these features in the future.
+**Many boards:** ManyIB will feature multiple boards with staff accounts and a database(s) shared between them for easy setup and moderation.  
+
+**Extra text formatting:** ManyIB will have text formatting features such as animated and glowing text.  
+
+**Migration from other engines:** ManyIB will (very soon!) have features to migrate sites too and from engines like vichan, sriracha, jschan and more soon.  
+
+
+Thank you to Trevor Slocum for TinyIB.
+
 # TinyIB - Lightweight and efficient [imageboard](https://en.wikipedia.org/wiki/Imageboard)
 [![Translate](https://translate.codeberg.org/widget/tinyib/tinyib/svg-badge.svg)](https://translate.codeberg.org/projects/tinyib/tinyib/)
 [![Donate](https://img.shields.io/liberapay/receives/rocket9labs.com.svg?logo=liberapay)](https://liberapay.com/rocket9labs.com)
